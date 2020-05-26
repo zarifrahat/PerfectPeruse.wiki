@@ -1,5 +1,6 @@
 # Postgres Database Schema
 
+## users
 | column name  |  data type |  details | 
 |---           |---          |---      |
 |  id            |      integer       |    not null, primary key     | 
@@ -12,3 +13,15 @@
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
+
+## books
+| column name  |  data type |  details | 
+|---           |---          |---      |
+|  id            |      integer       |    not null, primary key     | 
+|     title         |       string      |    not null, indexed     |
+|    author          |      string        |     not null    |   
+|    genre          |      string        |     not null    |  
+|    summary          |      text        |     not null    | 
+|    created_at          |      datetime        |     not null| 
+ |    updated_at          |      datetime        |     not null    | 
+
