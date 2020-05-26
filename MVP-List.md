@@ -12,10 +12,12 @@ PerfectPeruse is a clone of a very popular website for book lovers across the wo
 * Any user can view a books show page. 
 ### 4. Bookshelves
 * Users can have many bookshelves that hold books.
-* 
-
+* Bookshelves can be created, edited, and deleted.
 ### 5. Book Reviews and Ratings
-
+* Users are able to review a book they have read. They write their review and the review gets posted to the book's show page. Other Users can like the review.
+* Users can rate a book out of 5 stars. This affects the overall book rating on the website. 
+### 6. User Profile
+* Users can see their profile page with their favorite books, their bookshelves, and their recent activity.
 
 
 
