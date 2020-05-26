@@ -2,4 +2,4 @@ Welcome to the PerfectPeruse wiki!
 
 # PerfectPeruse Design Documents
 * [MVP List](https://github.com/zarifrahat/PerfectPeruse/wiki/MVP-List)
-* Schema
+* [Schema](https://github.com/zarifrahat/PerfectPeruse/wiki/Schema)
