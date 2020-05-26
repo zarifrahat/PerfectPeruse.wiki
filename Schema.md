@@ -21,7 +21,21 @@
 |     title         |       string      |    not null, indexed     |
 |    author          |      string        |     not null    |   
 |    genre          |      string        |     not null    |  
+|    rating          |      integer        |     not null    |
 |    summary          |      text        |     not null    | 
 |    created_at          |      datetime        |     not null| 
  |    updated_at          |      datetime        |     not null    | 
+
+
+## bookshelves
+| column name  |  data type |  details | 
+|---           |---          |---      |
+|  id            |      integer       |    not null, primary key     | 
+|     bookshelf_name         |       string      |    not null, indexed, unique     |
+|    owner_id	          |      integer        |     not null, indexed, foreign key    |   
+|    created_at          |      datetime        |     not null| 
+ |    updated_at          |      datetime        |     not null    | 
+* owner_id references users
+* index on bookshelf_name, unique: true
+
 
