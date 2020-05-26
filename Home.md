@@ -1,5 +1,5 @@
 Welcome to the PerfectPeruse wiki!
 
 # PerfectPeruse Design Documents
-* MVP List
+* [MVP List](https://github.com/zarifrahat/PerfectPeruse/wiki/MVP-List)
 * Schema
