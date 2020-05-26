@@ -38,4 +38,18 @@
 * owner_id references users
 * index on bookshelf_name, unique: true
 
+## reviews
+| column name  |  data type |  details | 
+|---           |---          |---      |
+|  id            |      integer       |    not null, primary key     | 
+|     reviewer_id	         |       integer      |    not null, indexed, unique, foreign key     |
+|    book_id	          |      integer        |     not null, indexed, foreign key    |  
+|    rating          |      float        |     not null|
+|    review          |      text        |     not null|  
+|    created_at          |      datetime        |     not null| 
+ |    updated_at          |      datetime        |     not null    | 
+* reviewer_id references users
+* book_id references books
+
+
 
