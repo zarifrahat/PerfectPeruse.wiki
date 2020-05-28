@@ -26,6 +26,6 @@
 * GET /api/books/:book_id/reviews - Gets all reviews for book of the selected id
 * POST /api/books/:book_id/reviews - Creates a review for book of the selected id
 * PATCH /api/books/:book_id/reviews/:id - Edit a review for book of the selected id, if it is your own.
-* DELETE /api/books/:book_id/reviews/:id - Delete a review for book of the selected id, , if it is your own.
+* DELETE /api/books/:book_id/reviews/:id - Delete a review for book of the selected id, if it is your own.
 
 
