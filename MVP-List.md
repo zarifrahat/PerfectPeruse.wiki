@@ -6,7 +6,8 @@ PerfectPeruse is a clone of a very popular website for book lovers across the wo
 ### 2. New account creation, login, and guest/demo login (2 Days)
 * Users can sign up, sign in, or log out.
 * Users can look at books and its reviews and ratings without being logged in.
-* Users need to be logged in to rate/review books themselves as well as add the books to a bookshelf.
+* Users need to be logged in to rate/review books themselves as well as create a bookshelf, and add the books to a bookshelf.
+* Users all start with default bookshelves of All, Read, Currently Reading, Want to read.
 ### 3. Books (2 Days)
 * Any user can search for a book.
 * Any user can view a books show page. 
