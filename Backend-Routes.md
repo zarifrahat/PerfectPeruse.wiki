@@ -16,10 +16,10 @@
 * GET/api/book/:id - Gets a single book
 
 ### bookshelves
-GET/api/users/:user_id/bookshelves - Gets all shelves of the chosen user
-GET/api/users/:user_id/bookshelves/:id - Gets single shelf of the selected id
-POST/api/users/:user_id/bookshelves - Creates a new bookshelf 
-DELETE/api/users/:user_id/bookshelves/:id - Removes a bookshelf of the selected id
+* GET/api/users/:user_id/bookshelves - Gets all shelves of the chosen user
+* GET/api/users/:user_id/bookshelves/:id - Gets single shelf of the selected id
+* POST/api/users/:user_id/bookshelves - Creates a new bookshelf 
+* DELETE/api/users/:user_id/bookshelves/:id - Removes a bookshelf of the selected id
 
 ### reviews 
 * GET /api/books/:book_id/reviews - Gets all reviews for book of the selected id
