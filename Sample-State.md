@@ -71,36 +71,43 @@
          id: 1,
          bookshelf_name: "Read",
          owner_id: 1,
+         bookIds: [1,2]
        },
        2: {
          id: 2,
          bookshelf_name: "Currently Reading",
          owner_id: 1,
+         bookIds: [1,3]
        },
        3: {
          id: 3,
          bookshelf_name: "Want to Read",
          owner_id: 1,
+         bookIds: [1,4]
        },
        4: {
          id: 4,
          bookshelf_name: "Read",
          owner_id: 2,
+         bookIds: [2,3]
        },
        5: {
          id: 5,
          bookshelf_name: "Currently Reading",
          owner_id: 2,
+         bookIds: [2,4]
        },
        6: {
          id: 6,
          bookshelf_name: "Want to Read",
          owner_id: 2,
+         bookIds: [2,3]
        },
        7: {
          id: 7,
          bookshelf_name: "Fantasy",
          owner_id: 2,
+         bookIds: [1,2,3]
        }
      },
      reviews: {
