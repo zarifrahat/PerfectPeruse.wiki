@@ -1,4 +1,4 @@
-\\\
+```
 {
   entities: {
      users: {
@@ -149,4 +149,4 @@
   },
   session: { currentUserId: 4 }
 }
-\\\
+```
