@@ -3,8 +3,9 @@
 
 ## API Endpoints
 ### users
-* POST /api/users - User sign up
+
 * GET /api/users/:id - Gets single User page
+* POST /api/users - User sign up
 * PATCH /api/users/:id - Edit User profile if it is your own
 
 ### session
