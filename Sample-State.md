@@ -1,5 +1,5 @@
 
-\\\{
+\\{
   entities: {
      users: {
       1: {
