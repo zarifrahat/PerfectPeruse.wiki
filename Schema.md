@@ -45,7 +45,7 @@
 |     reviewer_id	         |       integer      |    not null, indexed, unique, foreign key     |
 |    book_id	          |      integer        |     not null, indexed, foreign key    |  
 |    rating          |      float        |     not null|
-|    review          |      text        |     not null|  
+|    body          |      text        |     not null|  
 |    created_at          |      datetime        |     not null| 
  |    updated_at          |      datetime        |     not null    | 
 * reviewer_id references users
