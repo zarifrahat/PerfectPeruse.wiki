@@ -9,6 +9,7 @@ PerfectPeruse is a clone of a very popular website for book lovers across the wo
 * Users need to be logged in to rate/review books themselves as well as create a bookshelf, and add the books to a bookshelf.
 * Users all start with default bookshelves of All, Read, Currently Reading, Want to read.
 ### 3. Books (2 Days)
+* Simple search on Navbar.
 * Any user can search for a book.
 * Any user can view a books show page. 
 ### 4. Bookshelves (2 Days)
